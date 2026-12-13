@@ -3,7 +3,7 @@
 # CONTINUUM — Проект SIRIUS (Система GAUDI)
 
 > *«Вселенная не играет в кости. Не её масштаб.»*  
-> *Посвящается памяти моего деда, — механика с абсолютным слухом, который был моим педантичным романтиком, архивом смысла.*
+> *To the memory of my grandpa — a mechanic with absolute pitch, my pedantic romantic, an archive of meaning.*
 
 
 **Статус доступа:** PUBLIC (`ma555ter/Continuum`)  
