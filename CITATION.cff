@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use CONTINUUM (Project SIRIUS / GAUDI System) in your research, please cite it using these metadata."
+title: "CONTINUUM — Project SIRIUS (GAUDI System): Lean 4 Octonion Fano Algebra & x86-64 M504 Manifold"
+version: 6.1.1
+doi: 10.5281/zenodo.25025373
+date-released: 2026-12-05
+license: MIT
+authors:
+  - alias: "ma555ter"
+    name: "Sergey Loginov"
+    orcid: "https://orcid.org/0009-0004-1837-2053"
+keywords:
+  - lean4
+  - octonions
+  - fano-plane
+  - psl2-7
+  - mobius-manifold
+  - x86-64-assembly
+  - gaudi-system
+  - project-sirius
